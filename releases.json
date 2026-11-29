@@ -1,8 +1,48 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-11-27T22:43:01Z",
+  "updatedAt": "2026-11-29T02:04:00Z",
   "entries": [
+    {
+      "id": "9724839548735d66e938",
+      "title": "Бегущий по лезвию 2099 (Blade Runner 2099). Аид. (S01E01)",
+      "seriesRu": "Бегущий по лезвию 2099",
+      "seriesEn": "Blade Runner 2099",
+      "season": 1,
+      "episode": 1,
+      "published": "2026-11-28T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Blade_Runner_2099/season_1/episode_1/"
+    },
+    {
+      "id": "8556d86a798c5fc248dc",
+      "title": "Властелин колец: Кольца власти (The Lord of the Rings: The Rings of Power). Рок людской. (S03E08)",
+      "seriesRu": "Властелин колец: Кольца власти",
+      "seriesEn": "The Lord of the Rings: The Rings of Power",
+      "season": 3,
+      "episode": 8,
+      "published": "2026-11-28T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/The_Lord_of_the_Rings__The_Rings_of_Power/season_3/episode_8/"
+    },
+    {
+      "id": "9ab6401991126f027b6a",
+      "title": "Подноготная (The Lowdown). Башня. (S02E08)",
+      "seriesRu": "Подноготная",
+      "seriesEn": "The Lowdown",
+      "season": 2,
+      "episode": 8,
+      "published": "2026-11-28T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/The_Lowdown/season_2/episode_8/"
+    },
+    {
+      "id": "6efdccdced4568de37b3",
+      "title": "Дорогуша (Sweetpea). Зачем же ты всё испортил?. (S02E01)",
+      "seriesRu": "Дорогуша",
+      "seriesEn": "Sweetpea",
+      "season": 2,
+      "episode": 1,
+      "published": "2026-11-28T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Sweetpea/season_2/episode_1/"
+    },
     {
       "id": "882d26d170f713e4cca8",
       "title": "Властелин колец: Кольца власти (The Lord of the Rings: The Rings of Power). Ородруин. (S03E07)",
