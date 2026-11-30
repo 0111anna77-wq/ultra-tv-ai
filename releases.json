@@ -1,8 +1,38 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-11-30T01:20:28Z",
+  "updatedAt": "2026-11-30T23:42:29Z",
   "entries": [
+    {
+      "id": "9f58ab92affe8326ff00",
+      "title": "Перси Джексон и Олимпийцы (Percy Jackson and The Olympians). Мы посещаем свалку богов. (S03E04)",
+      "seriesRu": "Перси Джексон и Олимпийцы",
+      "seriesEn": "Percy Jackson and The Olympians",
+      "season": 3,
+      "episode": 4,
+      "published": "2026-11-30T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Percy_Jackson_and_The_Olympians/season_3/episode_4/"
+    },
+    {
+      "id": "1fd363fbddd6c30b4450",
+      "title": "Ноктюрн (Nocturne). Найди связь. (S01E06)",
+      "seriesRu": "Ноктюрн",
+      "seriesEn": "Nocturne",
+      "season": 1,
+      "episode": 6,
+      "published": "2026-11-30T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Nocturne/season_1/episode_6/"
+    },
+    {
+      "id": "ae95abfce27a82c97216",
+      "title": "Дорогуша (Sweetpea). Я занимаюсь этим дольше, чем ты. (S02E02)",
+      "seriesRu": "Дорогуша",
+      "seriesEn": "Sweetpea",
+      "season": 2,
+      "episode": 2,
+      "published": "2026-11-30T19:25:22Z",
+      "link": "https://www.lostfilm.download/mr/series/Sweetpea/season_2/episode_2/"
+    },
     {
       "id": "dd96689763a98036dc32",
       "title": "Декстер: Воскрешение (Dexter: Resurrection). Из прошлого. (S02E05)",
