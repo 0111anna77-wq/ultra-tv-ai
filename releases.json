@@ -1,8 +1,28 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-11-30T23:42:29Z",
+  "updatedAt": "2026-12-02T10:57:11Z",
   "entries": [
+    {
+      "id": "340935e52cfde41cf713",
+      "title": "Институт (Institute). Правда и последствия. (S02E04)",
+      "seriesRu": "Институт",
+      "seriesEn": "Institute",
+      "season": 2,
+      "episode": 4,
+      "published": "2026-12-01T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Institute/season_2/episode_4/"
+    },
+    {
+      "id": "489b9de7c215a9ce78fb",
+      "title": "Маршалы (Marshals). Плохое средство. (S02E08)",
+      "seriesRu": "Маршалы",
+      "seriesEn": "Marshals",
+      "season": 2,
+      "episode": 8,
+      "published": "2026-12-01T20:56:49Z",
+      "link": "https://www.lostfilm.download/mr/series/Marshals/season_2/episode_8/"
+    },
     {
       "id": "9f58ab92affe8326ff00",
       "title": "Перси Джексон и Олимпийцы (Percy Jackson and The Olympians). Мы посещаем свалку богов. (S03E04)",
