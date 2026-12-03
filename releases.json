@@ -1,8 +1,28 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-02T10:57:11Z",
+  "updatedAt": "2026-12-03T13:24:46Z",
   "entries": [
+    {
+      "id": "ea4a9da3240e5257bac8",
+      "title": "Дорогуша (Sweetpea). Я всегда была странной?. (S02E03)",
+      "seriesRu": "Дорогуша",
+      "seriesEn": "Sweetpea",
+      "season": 2,
+      "episode": 3,
+      "published": "2026-12-02T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Sweetpea/season_2/episode_3/"
+    },
+    {
+      "id": "fd7fb64c840db8db0240",
+      "title": "Город Бога: Борьба накаляется (City of God: The Fight Rages On). Эпизод 4. (S02E04)",
+      "seriesRu": "Город Бога: Борьба накаляется",
+      "seriesEn": "City of God: The Fight Rages On",
+      "season": 2,
+      "episode": 4,
+      "published": "2026-12-02T18:29:48Z",
+      "link": "https://www.lostfilm.download/mr/series/City_of_God_The_Fight_Rages_On/season_2/episode_4/"
+    },
     {
       "id": "340935e52cfde41cf713",
       "title": "Институт (Institute). Правда и последствия. (S02E04)",
