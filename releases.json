@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-03T13:24:46Z",
+  "updatedAt": "2026-12-04T08:24:18Z",
   "entries": [
+    {
+      "id": "242c3d7aed32c77be833",
+      "title": "Черный снег (Black Snow). Нераскрытое дело. (S01E01)",
+      "seriesRu": "Черный снег",
+      "seriesEn": "Black Snow",
+      "season": 1,
+      "episode": 1,
+      "published": "2026-12-03T19:04:01Z",
+      "link": "https://www.lostfilm.download/mr/series/Black_Snow/season_1/episode_1/"
+    },
     {
       "id": "ea4a9da3240e5257bac8",
       "title": "Дорогуша (Sweetpea). Я всегда была странной?. (S02E03)",
