@@ -1,8 +1,28 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-04T17:26:35Z",
+  "updatedAt": "2026-12-05T00:12:42Z",
   "entries": [
+    {
+      "id": "b845c208eaf8748586a1",
+      "title": "Бегущий по лезвию 2099 (Blade Runner 2099). Память, приди!. (S01E04)",
+      "seriesRu": "Бегущий по лезвию 2099",
+      "seriesEn": "Blade Runner 2099",
+      "season": 1,
+      "episode": 4,
+      "published": "2026-12-04T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Blade_Runner_2099/season_1/episode_4/"
+    },
+    {
+      "id": "ff76cac626db19131ff8",
+      "title": "Черный снег (Black Snow). Хищники. (S01E02)",
+      "seriesRu": "Черный снег",
+      "seriesEn": "Black Snow",
+      "season": 1,
+      "episode": 2,
+      "published": "2026-12-04T20:10:44Z",
+      "link": "https://www.lostfilm.download/mr/series/Black_Snow/season_1/episode_2/"
+    },
     {
       "id": "5d0bb633ef7470df01a0",
       "title": "Бегущий по лезвию 2099 (Blade Runner 2099). Хо-хо, народ. (S01E03)",
