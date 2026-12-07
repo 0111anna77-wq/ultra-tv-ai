@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-06T21:30:05Z",
+  "updatedAt": "2026-12-07T02:53:54Z",
   "entries": [
+    {
+      "id": "079e08fda849a6cec120",
+      "title": "Шершни (Yellowjackets). Она идёт ко дну. (S04E03)",
+      "seriesRu": "Шершни",
+      "seriesEn": "Yellowjackets",
+      "season": 4,
+      "episode": 3,
+      "published": "2026-12-06T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Yellowjackets/season_4/episode_3/"
+    },
     {
       "id": "903cc5993fec236687d7",
       "title": "Перси Джексон и Олимпийцы (Percy Jackson and The Olympians). У меня возникла проблема на плотине. (S03E05)",
