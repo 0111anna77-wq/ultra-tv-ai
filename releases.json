@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-09T00:58:46Z",
+  "updatedAt": "2026-12-09T12:46:19Z",
   "entries": [
+    {
+      "id": "9b35528271989852fdc2",
+      "title": "Институт (Institute). Скребок. (S02E05)",
+      "seriesRu": "Институт",
+      "seriesEn": "Institute",
+      "season": 2,
+      "episode": 5,
+      "published": "2026-12-09T09:27:28Z",
+      "link": "https://www.lostfilm.download/mr/series/Institute/season_2/episode_5/"
+    },
     {
       "id": "fe92df149bf2e572887f",
       "title": "Маршалы (Marshals). Всё не по плану. (S02E09)",
