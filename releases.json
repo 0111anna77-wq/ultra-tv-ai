@@ -1,8 +1,58 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-09T12:46:19Z",
+  "updatedAt": "2026-12-10T03:45:41Z",
   "entries": [
+    {
+      "id": "983349c267340264a9a0",
+      "title": "Дорогуша (Sweetpea). Никто не идеален. (S02E06)",
+      "seriesRu": "Дорогуша",
+      "seriesEn": "Sweetpea",
+      "season": 2,
+      "episode": 6,
+      "published": "2026-12-09T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Sweetpea/season_2/episode_6/"
+    },
+    {
+      "id": "5ee4412f5c5798fe769c",
+      "title": "Страйк (Strike). Бегущая могила, часть первая. (S06E01)",
+      "seriesRu": "Страйк",
+      "seriesEn": "Strike",
+      "season": 6,
+      "episode": 1,
+      "published": "2026-12-09T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Strike/season_6/episode_1/"
+    },
+    {
+      "id": "31d5e40b464564640196",
+      "title": "Город Бога: Борьба накаляется (City of God: The Fight Rages On). Эпизод 5. (S02E05)",
+      "seriesRu": "Город Бога: Борьба накаляется",
+      "seriesEn": "City of God: The Fight Rages On",
+      "season": 2,
+      "episode": 5,
+      "published": "2026-12-09T20:43:38Z",
+      "link": "https://www.lostfilm.download/mr/series/City_of_God_The_Fight_Rages_On/season_2/episode_5/"
+    },
+    {
+      "id": "0328428a887c1470a56b",
+      "title": "Гордость и предубеждение (Pride and Prejudice). Эпизод 3. (S01E03)",
+      "seriesRu": "Гордость и предубеждение",
+      "seriesEn": "Pride and Prejudice",
+      "season": 1,
+      "episode": 3,
+      "published": "2026-12-09T18:51:22Z",
+      "link": "https://www.lostfilm.download/mr/series/Pride_and_Prejudice/season_1/episode_3/"
+    },
+    {
+      "id": "e35422951242445afffb",
+      "title": "Бегущий по лезвию 2099 (Blade Runner 2099). Раздели фантазию. (S01E08)",
+      "seriesRu": "Бегущий по лезвию 2099",
+      "seriesEn": "Blade Runner 2099",
+      "season": 1,
+      "episode": 8,
+      "published": "2026-12-09T16:26:47Z",
+      "link": "https://www.lostfilm.download/mr/series/Blade_Runner_2099/season_1/episode_8/"
+    },
     {
       "id": "9b35528271989852fdc2",
       "title": "Институт (Institute). Скребок. (S02E05)",
