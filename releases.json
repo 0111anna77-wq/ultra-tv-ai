@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-10T03:45:41Z",
+  "updatedAt": "2026-12-10T18:58:15Z",
   "entries": [
+    {
+      "id": "13b09f21d5f1f0569b58",
+      "title": "Гордость и предубеждение (Pride and Prejudice). Эпизод 4. (S01E04)",
+      "seriesRu": "Гордость и предубеждение",
+      "seriesEn": "Pride and Prejudice",
+      "season": 1,
+      "episode": 4,
+      "published": "2026-12-10T12:03:55Z",
+      "link": "https://www.lostfilm.download/mr/series/Pride_and_Prejudice/season_1/episode_4/"
+    },
     {
       "id": "983349c267340264a9a0",
       "title": "Дорогуша (Sweetpea). Никто не идеален. (S02E06)",
