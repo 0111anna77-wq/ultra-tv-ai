@@ -1,8 +1,28 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-10T18:58:15Z",
+  "updatedAt": "2026-12-11T09:44:28Z",
   "entries": [
+    {
+      "id": "b80297a87468cbe30134",
+      "title": "Убийства в одном здании (Only Murders in the Building). Смена караула. (S06E01)",
+      "seriesRu": "Убийства в одном здании",
+      "seriesEn": "Only Murders in the Building",
+      "season": 6,
+      "episode": 1,
+      "published": "2026-12-10T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Only_Murders_in_the_Building/season_6/episode_1/"
+    },
+    {
+      "id": "b155ec876fa42460e232",
+      "title": "Черный снег (Black Snow). Пропавшие парни. (S01E04)",
+      "seriesRu": "Черный снег",
+      "seriesEn": "Black Snow",
+      "season": 1,
+      "episode": 4,
+      "published": "2026-12-10T20:02:03Z",
+      "link": "https://www.lostfilm.download/mr/series/Black_Snow/season_1/episode_4/"
+    },
     {
       "id": "13b09f21d5f1f0569b58",
       "title": "Гордость и предубеждение (Pride and Prejudice). Эпизод 4. (S01E04)",
