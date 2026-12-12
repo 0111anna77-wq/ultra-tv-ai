@@ -1,8 +1,48 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-11T09:44:28Z",
+  "updatedAt": "2026-12-12T02:53:35Z",
   "entries": [
+    {
+      "id": "56dd1ca35d10b06b070e",
+      "title": "Страйк (Strike).  Бегущая могила, часть вторая. (S06E02)",
+      "seriesRu": "Страйк",
+      "seriesEn": "Strike",
+      "season": 6,
+      "episode": 2,
+      "published": "2026-12-12T01:13:05Z",
+      "link": "https://www.lostfilm.download/mr/series/Strike/season_6/episode_2/"
+    },
+    {
+      "id": "17e11cf585c672e54f84",
+      "title": "Черный снег (Black Snow). Сладко, сладко. (S01E05)",
+      "seriesRu": "Черный снег",
+      "seriesEn": "Black Snow",
+      "season": 1,
+      "episode": 5,
+      "published": "2026-12-12T00:49:26Z",
+      "link": "https://www.lostfilm.download/mr/series/Black_Snow/season_1/episode_5/"
+    },
+    {
+      "id": "1ded4c4ed8f64fbb2fd3",
+      "title": "Гордость и предубеждение (Pride and Prejudice). . (S01E05)",
+      "seriesRu": "Гордость и предубеждение",
+      "seriesEn": "",
+      "season": 1,
+      "episode": 5,
+      "published": "2026-12-11T20:59:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Pride_and_Prejudice/season_1/episode_5/"
+    },
+    {
+      "id": "786dea44d06be4c3cd05",
+      "title": "Убийства в одном здании (Only Murders in the Building). Девчушки с кудряшками. (S06E02)",
+      "seriesRu": "Убийства в одном здании",
+      "seriesEn": "Only Murders in the Building",
+      "season": 6,
+      "episode": 2,
+      "published": "2026-12-11T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Only_Murders_in_the_Building/season_6/episode_2/"
+    },
     {
       "id": "b80297a87468cbe30134",
       "title": "Убийства в одном здании (Only Murders in the Building). Смена караула. (S06E01)",
