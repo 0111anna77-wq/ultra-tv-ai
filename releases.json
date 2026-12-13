@@ -1,8 +1,28 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-12T02:53:35Z",
+  "updatedAt": "2026-12-13T07:33:41Z",
   "entries": [
+    {
+      "id": "d8e2952a4527ebbda844",
+      "title": "Черный снег (Black Snow). Призраки говорят. (S01E06)",
+      "seriesRu": "Черный снег",
+      "seriesEn": "Black Snow",
+      "season": 1,
+      "episode": 6,
+      "published": "2026-12-12T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Black_Snow/season_1/episode_6/"
+    },
+    {
+      "id": "d23469f5ce43ee70eeba",
+      "title": "Гордость и предубеждение (Pride and Prejudice). Эпизод 6. (S01E06)",
+      "seriesRu": "Гордость и предубеждение",
+      "seriesEn": "Pride and Prejudice",
+      "season": 1,
+      "episode": 6,
+      "published": "2026-12-12T19:06:51Z",
+      "link": "https://www.lostfilm.download/mr/series/Pride_and_Prejudice/season_1/episode_6/"
+    },
     {
       "id": "56dd1ca35d10b06b070e",
       "title": "Страйк (Strike).  Бегущая могила, часть вторая. (S06E02)",
@@ -22,6 +42,16 @@
       "episode": 5,
       "published": "2026-12-12T00:49:26Z",
       "link": "https://www.lostfilm.download/mr/series/Black_Snow/season_1/episode_5/"
+    },
+    {
+      "id": "a8109c01cb2d235ca28a",
+      "title": "Гордость и предубеждение (Pride and Prejudice). Эпизод 5. (S01E05)",
+      "seriesRu": "Гордость и предубеждение",
+      "seriesEn": "Pride and Prejudice",
+      "season": 1,
+      "episode": 5,
+      "published": "2026-12-11T20:59:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Pride_and_Prejudice/season_1/episode_5/"
     },
     {
       "id": "1ded4c4ed8f64fbb2fd3",
