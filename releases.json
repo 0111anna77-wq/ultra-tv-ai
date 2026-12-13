@@ -1,8 +1,48 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-13T07:33:41Z",
+  "updatedAt": "2026-12-13T23:09:35Z",
   "entries": [
+    {
+      "id": "a41b729f8ace40b1df0e",
+      "title": "12 12 12 (12 12 12). Я знаю, кто ты. (S01E06)",
+      "seriesRu": "12 12 12",
+      "seriesEn": "",
+      "season": 1,
+      "episode": 6,
+      "published": "2026-12-13T20:59:00Z",
+      "link": "https://www.lostfilm.download/mr/series/12_12_12/season_1/episode_6/"
+    },
+    {
+      "id": "70230a72fa3f74fdf54c",
+      "title": "Король Талсы (Tulsa King). Собраться с духом. (S04E09)",
+      "seriesRu": "Король Талсы",
+      "seriesEn": "Tulsa King",
+      "season": 4,
+      "episode": 9,
+      "published": "2026-12-13T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Tulsa_King/season_4/episode_9/"
+    },
+    {
+      "id": "e946f5d6ad6062dc9efd",
+      "title": "Перси Джексон и Олимпийцы (Percy Jackson and The Olympians). Я взваливаю на себя пару миллионов лишних кило. (S03E07)",
+      "seriesRu": "Перси Джексон и Олимпийцы",
+      "seriesEn": "Percy Jackson and The Olympians",
+      "season": 3,
+      "episode": 7,
+      "published": "2026-12-13T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Percy_Jackson_and_The_Olympians/season_3/episode_7/"
+    },
+    {
+      "id": "7df8e63dc8bd277c055c",
+      "title": "Декстер: Воскрешение (Dexter: Resurrection). Игра началась. (S02E07)",
+      "seriesRu": "Декстер: Воскрешение",
+      "seriesEn": "Dexter: Resurrection",
+      "season": 2,
+      "episode": 7,
+      "published": "2026-12-13T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Dexter_Resurrection/season_2/episode_7/"
+    },
     {
       "id": "d8e2952a4527ebbda844",
       "title": "Черный снег (Black Snow). Призраки говорят. (S01E06)",
