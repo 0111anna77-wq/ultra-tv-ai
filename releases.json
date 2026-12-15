@@ -1,8 +1,28 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-14T10:43:59Z",
+  "updatedAt": "2026-12-15T07:59:14Z",
   "entries": [
+    {
+      "id": "b414e3ddf50ad2dc4def",
+      "title": "Перси Джексон и Олимпийцы (Percy Jackson and The Olympians). Боги голосуют, как нас убить. (S03E08)",
+      "seriesRu": "Перси Джексон и Олимпийцы",
+      "seriesEn": "Percy Jackson and The Olympians",
+      "season": 3,
+      "episode": 8,
+      "published": "2026-12-14T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Percy_Jackson_and_The_Olympians/season_3/episode_8/"
+    },
+    {
+      "id": "860606844079429c4a74",
+      "title": "Ноктюрн (Nocturne). Один на один. (S01E08)",
+      "seriesRu": "Ноктюрн",
+      "seriesEn": "Nocturne",
+      "season": 1,
+      "episode": 8,
+      "published": "2026-12-14T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Nocturne/season_1/episode_8/"
+    },
     {
       "id": "a41b729f8ace40b1df0e",
       "title": "12 12 12 (12 12 12). Я знаю, кто ты. (S01E06)",
