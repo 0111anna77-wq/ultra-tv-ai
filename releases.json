@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-16T14:54:24Z",
+  "updatedAt": "2026-12-16T22:38:36Z",
   "entries": [
+    {
+      "id": "0b2af849c11efdd08d16",
+      "title": "САС: Неизвестные герои (SAS: Rogue Heroes). 1 серия. (S01E01)",
+      "seriesRu": "САС: Неизвестные герои",
+      "seriesEn": "SAS: Rogue Heroes",
+      "season": 1,
+      "episode": 1,
+      "published": "2026-12-16T15:30:55Z",
+      "link": "https://www.lostfilm.download/mr/series/SAS_Rogue_Heroes/season_1/episode_1/"
+    },
     {
       "id": "8e69201ef523c85cef8c",
       "title": "Город Бога: Борьба накаляется (City of God: The Fight Rages On). Эпизод 6. (S02E06)",
