@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-16T03:43:48Z",
+  "updatedAt": "2026-12-16T14:54:24Z",
   "entries": [
+    {
+      "id": "8e69201ef523c85cef8c",
+      "title": "Город Бога: Борьба накаляется (City of God: The Fight Rages On). Эпизод 6. (S02E06)",
+      "seriesRu": "Город Бога: Борьба накаляется",
+      "seriesEn": "City of God: The Fight Rages On",
+      "season": 2,
+      "episode": 6,
+      "published": "2026-12-16T10:59:30Z",
+      "link": "https://www.lostfilm.download/mr/series/City_of_God_The_Fight_Rages_On/season_2/episode_6/"
+    },
     {
       "id": "4e2b3f1ccd8619c00d3c",
       "title": "Институт (Institute). Стержень. (S02E06)",
