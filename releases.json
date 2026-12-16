@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-15T07:59:14Z",
+  "updatedAt": "2026-12-16T03:43:48Z",
   "entries": [
+    {
+      "id": "4e2b3f1ccd8619c00d3c",
+      "title": "Институт (Institute). Стержень. (S02E06)",
+      "seriesRu": "Институт",
+      "seriesEn": "Institute",
+      "season": 2,
+      "episode": 6,
+      "published": "2026-12-15T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Institute/season_2/episode_6/"
+    },
     {
       "id": "b414e3ddf50ad2dc4def",
       "title": "Перси Джексон и Олимпийцы (Percy Jackson and The Olympians). Боги голосуют, как нас убить. (S03E08)",
