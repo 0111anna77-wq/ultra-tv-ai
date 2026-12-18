@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-18T00:34:35Z",
+  "updatedAt": "2026-12-18T21:58:28Z",
   "entries": [
+    {
+      "id": "6858c1431dc0c0171a72",
+      "title": "Черный снег (Black Snow). Надежда. (S02E02)",
+      "seriesRu": "Черный снег",
+      "seriesEn": "Black Snow",
+      "season": 2,
+      "episode": 2,
+      "published": "2026-12-18T20:39:38Z",
+      "link": "https://www.lostfilm.download/mr/series/Black_Snow/season_2/episode_2/"
+    },
     {
       "id": "e0cc8b7c395d5fa754c7",
       "title": "Убийства в одном здании (Only Murders in the Building). Тепличный цветок. (S06E03)",
