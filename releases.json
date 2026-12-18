@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-17T20:48:06Z",
+  "updatedAt": "2026-12-18T00:34:35Z",
   "entries": [
+    {
+      "id": "e0cc8b7c395d5fa754c7",
+      "title": "Убийства в одном здании (Only Murders in the Building). Тепличный цветок. (S06E03)",
+      "seriesRu": "Убийства в одном здании",
+      "seriesEn": "Only Murders in the Building",
+      "season": 6,
+      "episode": 3,
+      "published": "2026-12-17T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Only_Murders_in_the_Building/season_6/episode_3/"
+    },
     {
       "id": "43f4833604bef27a6f17",
       "title": "Страйк (Strike). Бегущая могила, часть третья. (S06E03)",
