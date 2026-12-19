@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-19T01:17:00Z",
+  "updatedAt": "2026-12-19T06:25:55Z",
   "entries": [
+    {
+      "id": "d6efee59796e0ee08f44",
+      "title": "Страйк (Strike). Бегущая могила, часть четвёртая. (S06E04)",
+      "seriesRu": "Страйк",
+      "seriesEn": "Strike",
+      "season": 6,
+      "episode": 4,
+      "published": "2026-12-19T02:21:12Z",
+      "link": "https://www.lostfilm.download/mr/series/Strike/season_6/episode_4/"
+    },
     {
       "id": "151da7a7d5b00c90c97c",
       "title": "САС: Неизвестные герои (SAS: Rogue Heroes). 2 серия. (S01E02)",
