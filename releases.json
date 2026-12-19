@@ -1,8 +1,28 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-18T21:58:28Z",
+  "updatedAt": "2026-12-19T01:17:00Z",
   "entries": [
+    {
+      "id": "151da7a7d5b00c90c97c",
+      "title": "САС: Неизвестные герои (SAS: Rogue Heroes). 2 серия. (S01E02)",
+      "seriesRu": "САС: Неизвестные герои",
+      "seriesEn": "SAS: Rogue Heroes",
+      "season": 1,
+      "episode": 2,
+      "published": "2026-12-19T01:13:45Z",
+      "link": "https://www.lostfilm.download/mr/series/SAS_Rogue_Heroes/season_1/episode_2/"
+    },
+    {
+      "id": "e094f82af132813da980",
+      "title": "Убийства в одном здании (Only Murders in the Building). Дуэты. (S06E04)",
+      "seriesRu": "Убийства в одном здании",
+      "seriesEn": "Only Murders in the Building",
+      "season": 6,
+      "episode": 4,
+      "published": "2026-12-19T00:21:02Z",
+      "link": "https://www.lostfilm.download/mr/series/Only_Murders_in_the_Building/season_6/episode_4/"
+    },
     {
       "id": "6858c1431dc0c0171a72",
       "title": "Черный снег (Black Snow). Надежда. (S02E02)",
