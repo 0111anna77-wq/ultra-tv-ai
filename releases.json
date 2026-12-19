@@ -1,8 +1,28 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-19T06:25:55Z",
+  "updatedAt": "2026-12-19T23:33:40Z",
   "entries": [
+    {
+      "id": "9138ced19d14bcdd6c43",
+      "title": "САС: Неизвестные герои (SAS: Rogue Heroes). 3 серия. (S01E03)",
+      "seriesRu": "САС: Неизвестные герои",
+      "seriesEn": "SAS: Rogue Heroes",
+      "season": 1,
+      "episode": 3,
+      "published": "2026-12-19T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/SAS_Rogue_Heroes/season_1/episode_3/"
+    },
+    {
+      "id": "2150897a27f753f851bc",
+      "title": "Черный снег (Black Snow). Призрак. (S02E03)",
+      "seriesRu": "Черный снег",
+      "seriesEn": "Black Snow",
+      "season": 2,
+      "episode": 3,
+      "published": "2026-12-19T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Black_Snow/season_2/episode_3/"
+    },
     {
       "id": "d6efee59796e0ee08f44",
       "title": "Страйк (Strike). Бегущая могила, часть четвёртая. (S06E04)",
