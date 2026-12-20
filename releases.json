@@ -1,8 +1,38 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-19T23:33:40Z",
+  "updatedAt": "2026-12-20T22:51:44Z",
   "entries": [
+    {
+      "id": "fed365a30bb8954be167",
+      "title": "Король Талсы (Tulsa King). Опрос при увольнении. (S04E10)",
+      "seriesRu": "Король Талсы",
+      "seriesEn": "Tulsa King",
+      "season": 4,
+      "episode": 10,
+      "published": "2026-12-20T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Tulsa_King/season_4/episode_10/"
+    },
+    {
+      "id": "c3116e88d76d5d5dcec6",
+      "title": "Шершни (Yellowjackets). Выживает сильнейший. (S04E05)",
+      "seriesRu": "Шершни",
+      "seriesEn": "Yellowjackets",
+      "season": 4,
+      "episode": 5,
+      "published": "2026-12-20T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Yellowjackets/season_4/episode_5/"
+    },
+    {
+      "id": "bf86caea6a5f58cfb92c",
+      "title": "Декстер: Воскрешение (Dexter: Resurrection). Первое правило. (S02E08)",
+      "seriesRu": "Декстер: Воскрешение",
+      "seriesEn": "Dexter: Resurrection",
+      "season": 2,
+      "episode": 8,
+      "published": "2026-12-20T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Dexter_Resurrection/season_2/episode_8/"
+    },
     {
       "id": "9138ced19d14bcdd6c43",
       "title": "САС: Неизвестные герои (SAS: Rogue Heroes). 3 серия. (S01E03)",
