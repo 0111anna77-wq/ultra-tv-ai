@@ -1,8 +1,48 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-21T02:03:06Z",
+  "updatedAt": "2026-12-21T18:56:39Z",
   "entries": [
+    {
+      "id": "36bb83489f5b480f3102",
+      "title": "Ноктюрн (Nocturne). Воссоединение. (S01E09)",
+      "seriesRu": "Ноктюрн",
+      "seriesEn": "Nocturne",
+      "season": 1,
+      "episode": 9,
+      "published": "2026-12-21T13:35:07Z",
+      "link": "https://www.lostfilm.download/mr/series/Nocturne/season_1/episode_9/"
+    },
+    {
+      "id": "5d02784ed12a953993ca",
+      "title": "Король Фриско (Frisco King). Судьба-злодейка, да ещё и зубастая. (S01E01)",
+      "seriesRu": "Король Фриско",
+      "seriesEn": "Frisco King",
+      "season": 1,
+      "episode": 1,
+      "published": "2026-12-21T13:33:21Z",
+      "link": "https://www.lostfilm.download/mr/series/Frisco_King/season_1/episode_1/"
+    },
+    {
+      "id": "b21777106faa9791c774",
+      "title": "Страйк (Strike). Бегущая могила, часть пятая. (S06E05)",
+      "seriesRu": "Страйк",
+      "seriesEn": "Strike",
+      "season": 6,
+      "episode": 5,
+      "published": "2026-12-21T13:31:43Z",
+      "link": "https://www.lostfilm.download/mr/series/Strike/season_6/episode_5/"
+    },
+    {
+      "id": "9285ebf401ebb0aaebd6",
+      "title": "Третий лишний: Мультсериал (Ted: The Animated Series). Революцию хотите?. (S01E01)",
+      "seriesRu": "Третий лишний: Мультсериал",
+      "seriesEn": "Ted: The Animated Series",
+      "season": 1,
+      "episode": 1,
+      "published": "2026-12-21T13:30:15Z",
+      "link": "https://www.lostfilm.download/mr/series/Ted_The_Animated_Series/season_1/episode_1/"
+    },
     {
       "id": "fed365a30bb8954be167",
       "title": "Король Талсы (Tulsa King). Опрос при увольнении. (S04E10)",
