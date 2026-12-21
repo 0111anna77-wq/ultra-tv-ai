@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-20T22:51:44Z",
+  "updatedAt": "2026-12-21T02:03:06Z",
   "entries": [
     {
       "id": "fed365a30bb8954be167",
@@ -32,6 +32,16 @@
       "episode": 8,
       "published": "2026-12-20T20:58:00Z",
       "link": "https://www.lostfilm.download/mr/series/Dexter_Resurrection/season_2/episode_8/"
+    },
+    {
+      "id": "0f2b750cb84a4ac8cc8e",
+      "title": "12 12 12 (12 12 12). Ты один из нас. Возможно, ты всегда им был. (S01E07)",
+      "seriesRu": "12 12 12",
+      "seriesEn": "",
+      "season": 1,
+      "episode": 7,
+      "published": "2026-12-20T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/12_12_12/season_1/episode_7/"
     },
     {
       "id": "9138ced19d14bcdd6c43",
