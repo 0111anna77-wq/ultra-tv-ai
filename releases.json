@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-21T18:56:39Z",
+  "updatedAt": "2026-12-22T21:27:58Z",
   "entries": [
+    {
+      "id": "e8c3a6badad98f20f4d7",
+      "title": "Институт (Institute). Прорыв. (S02E07)",
+      "seriesRu": "Институт",
+      "seriesEn": "Institute",
+      "season": 2,
+      "episode": 7,
+      "published": "2026-12-22T20:13:27Z",
+      "link": "https://www.lostfilm.download/mr/series/Institute/season_2/episode_7/"
+    },
     {
       "id": "36bb83489f5b480f3102",
       "title": "Ноктюрн (Nocturne). Воссоединение. (S01E09)",
