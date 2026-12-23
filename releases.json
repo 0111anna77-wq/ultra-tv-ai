@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-22T21:27:58Z",
+  "updatedAt": "2026-12-23T01:46:18Z",
   "entries": [
+    {
+      "id": "cd9a4106c66284896af5",
+      "title": "Король Фриско (Frisco King). Курочка по зёрнышку. (S01E02)",
+      "seriesRu": "Король Фриско",
+      "seriesEn": "Frisco King",
+      "season": 1,
+      "episode": 2,
+      "published": "2026-12-22T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Frisco_King/season_1/episode_2/"
+    },
     {
       "id": "e8c3a6badad98f20f4d7",
       "title": "Институт (Institute). Прорыв. (S02E07)",
