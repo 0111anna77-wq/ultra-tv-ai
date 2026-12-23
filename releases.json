@@ -1,8 +1,28 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-23T01:46:18Z",
+  "updatedAt": "2026-12-23T15:47:26Z",
   "entries": [
+    {
+      "id": "0e408def939ec3220d87",
+      "title": "Третий лишний: Мультсериал (Ted: The Animated Series). Дрочка. (S01E02)",
+      "seriesRu": "Третий лишний: Мультсериал",
+      "seriesEn": "Ted: The Animated Series",
+      "season": 1,
+      "episode": 2,
+      "published": "2026-12-23T14:59:41Z",
+      "link": "https://www.lostfilm.download/mr/series/Ted_The_Animated_Series/season_1/episode_2/"
+    },
+    {
+      "id": "b88a9fbaef933968c19e",
+      "title": "САС: Неизвестные герои (SAS: Rogue Heroes). 4 серия. (S01E04)",
+      "seriesRu": "САС: Неизвестные герои",
+      "seriesEn": "SAS: Rogue Heroes",
+      "season": 1,
+      "episode": 4,
+      "published": "2026-12-23T08:51:47Z",
+      "link": "https://www.lostfilm.download/mr/series/SAS_Rogue_Heroes/season_1/episode_4/"
+    },
     {
       "id": "cd9a4106c66284896af5",
       "title": "Король Фриско (Frisco King). Курочка по зёрнышку. (S01E02)",
