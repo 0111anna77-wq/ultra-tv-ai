@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-25T01:51:10Z",
+  "updatedAt": "2026-12-25T16:35:03Z",
   "entries": [
+    {
+      "id": "5a1d00c9a2bcc11e2cc4",
+      "title": "Черный снег (Black Snow). Деньги. (S02E05)",
+      "seriesRu": "Черный снег",
+      "seriesEn": "Black Snow",
+      "season": 2,
+      "episode": 5,
+      "published": "2026-12-25T12:23:26Z",
+      "link": "https://www.lostfilm.download/mr/series/Black_Snow/season_2/episode_5/"
+    },
     {
       "id": "e5af819003754f674d77",
       "title": "Институт (Institute). Другая сторона. (S02E08)",
