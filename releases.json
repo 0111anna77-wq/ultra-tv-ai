@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-25T16:35:03Z",
+  "updatedAt": "2026-12-25T21:37:36Z",
   "entries": [
+    {
+      "id": "795cafb7f82103a8e1d7",
+      "title": "САС: Неизвестные герои (SAS: Rogue Heroes). 5 серия. (S01E05)",
+      "seriesRu": "САС: Неизвестные герои",
+      "seriesEn": "SAS: Rogue Heroes",
+      "season": 1,
+      "episode": 5,
+      "published": "2026-12-25T20:30:22Z",
+      "link": "https://www.lostfilm.download/mr/series/SAS_Rogue_Heroes/season_1/episode_5/"
+    },
     {
       "id": "5a1d00c9a2bcc11e2cc4",
       "title": "Черный снег (Black Snow). Деньги. (S02E05)",
