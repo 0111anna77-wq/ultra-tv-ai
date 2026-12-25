@@ -1,8 +1,38 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-23T15:47:26Z",
+  "updatedAt": "2026-12-25T01:51:10Z",
   "entries": [
+    {
+      "id": "e5af819003754f674d77",
+      "title": "Институт (Institute). Другая сторона. (S02E08)",
+      "seriesRu": "Институт",
+      "seriesEn": "Institute",
+      "season": 2,
+      "episode": 8,
+      "published": "2026-12-24T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Institute/season_2/episode_8/"
+    },
+    {
+      "id": "87c0639305175f8b3347",
+      "title": "Черный снег (Black Snow). Контроль. (S02E04)",
+      "seriesRu": "Черный снег",
+      "seriesEn": "Black Snow",
+      "season": 2,
+      "episode": 4,
+      "published": "2026-12-24T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Black_Snow/season_2/episode_4/"
+    },
+    {
+      "id": "19b08113d3ab78969e93",
+      "title": "Убийства в одном здании (Only Murders in the Building). Принудительная перспектива. (S06E05)",
+      "seriesRu": "Убийства в одном здании",
+      "seriesEn": "Only Murders in the Building",
+      "season": 6,
+      "episode": 5,
+      "published": "2026-12-24T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Only_Murders_in_the_Building/season_6/episode_5/"
+    },
     {
       "id": "0e408def939ec3220d87",
       "title": "Третий лишний: Мультсериал (Ted: The Animated Series). Дрочка. (S01E02)",
