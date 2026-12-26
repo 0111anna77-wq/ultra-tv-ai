@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-26T01:47:00Z",
+  "updatedAt": "2026-12-26T19:25:14Z",
   "entries": [
+    {
+      "id": "5a317f67ae8dc5304b39",
+      "title": "Третий лишний: Мультсериал (Ted: The Animated Series). Папкина трава. (S01E04)",
+      "seriesRu": "Третий лишний: Мультсериал",
+      "seriesEn": "Ted: The Animated Series",
+      "season": 1,
+      "episode": 4,
+      "published": "2026-12-26T18:54:37Z",
+      "link": "https://www.lostfilm.download/mr/series/Ted_The_Animated_Series/season_1/episode_4/"
+    },
     {
       "id": "acbc8928fefdf384e8e0",
       "title": "Третий лишний: Мультсериал (Ted: The Animated Series). Звезда рыгнулась. (S01E03)",
