@@ -337,10 +337,15 @@ function playerModule(){
   function officialLinks(){
     if(!current)return '';
     const offers=Array.isArray(remoteOptions.shows?.[current.key])?remoteOptions.shows[current.key]:[];
-    if(!offers.length)return '';
-    return '<div class="ut-offers-title">Официальные страницы просмотра (откроются отдельно; доступность зависит от страны и подписки)</div><div class="ut-offers-links">'+
+    const official=offers.length?'<div class="ut-offers-title">Официальные страницы просмотра (откроются отдельно; доступность зависит от страны и подписки)</div><div class="ut-offers-links">'+
       offers.filter(a=>{try{validUrl(a.url);return true}catch{return false}})
-      .map(a=>'<a href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer">'+esc(a.name||'Площадка')+' ↗</a>').join('')+'</div>';
+      .map(a=>'<a href="'+esc(a.url)+'" target="_blank" rel="noopener noreferrer">'+esc(a.name||'Площадка')+' ↗</a>').join('')+'</div>':'';
+    // Filmix FAQ only permits an external link, not third-party embedding.
+    // Keep this link outside list(), source preference, autoplay and history.
+    const filmix='<section class="ut-filmix-fallback" aria-label="Дополнительный внешний поиск">'+
+      '<div class="ut-offers-title">Резервная внешняя страница: ищите сериал, сезон и озвучку вручную. Доступность и качество не проверены.</div>'+
+      '<div class="ut-offers-links"><a href="https://filmix.la/" target="_blank" rel="noopener noreferrer">Filmix · поиск на сайте ↗</a></div></section>';
+    return official+filmix;
   }
   async function loadOptions(){
     try{
