@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-25T21:37:36Z",
+  "updatedAt": "2026-12-26T01:47:00Z",
   "entries": [
+    {
+      "id": "acbc8928fefdf384e8e0",
+      "title": "Третий лишний: Мультсериал (Ted: The Animated Series). Звезда рыгнулась. (S01E03)",
+      "seriesRu": "Третий лишний: Мультсериал",
+      "seriesEn": "Ted: The Animated Series",
+      "season": 1,
+      "episode": 3,
+      "published": "2026-12-25T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Ted_The_Animated_Series/season_1/episode_3/"
+    },
     {
       "id": "795cafb7f82103a8e1d7",
       "title": "САС: Неизвестные герои (SAS: Rogue Heroes). 5 серия. (S01E05)",
