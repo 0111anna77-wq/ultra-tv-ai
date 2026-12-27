@@ -1,8 +1,38 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-27T16:38:33Z",
+  "updatedAt": "2026-12-27T21:01:43Z",
   "entries": [
+    {
+      "id": "1995c7764bca8eae4727",
+      "title": "Шершни (Yellowjackets). Другая Тай. (S04E06)",
+      "seriesRu": "Шершни",
+      "seriesEn": "Yellowjackets",
+      "season": 4,
+      "episode": 6,
+      "published": "2026-12-27T20:40:33Z",
+      "link": "https://www.lostfilm.download/mr/series/Yellowjackets/season_4/episode_6/"
+    },
+    {
+      "id": "c76dd563a4a3fbace292",
+      "title": "Эмили в Париже (Emily in Paris).  Из Греции с любовью. (S06E01)",
+      "seriesRu": "Эмили в Париже",
+      "seriesEn": "Emily in Paris",
+      "season": 6,
+      "episode": 1,
+      "published": "2026-12-27T20:19:19Z",
+      "link": "https://www.lostfilm.download/mr/series/Emily_in_Paris/season_6/episode_1/"
+    },
+    {
+      "id": "af0759a9fc11f5fde9cb",
+      "title": "12 12 12 (12 12 12). Банки должны заплатить. (S01E08)",
+      "seriesRu": "12 12 12",
+      "seriesEn": "",
+      "season": 1,
+      "episode": 8,
+      "published": "2026-12-27T19:46:10Z",
+      "link": "https://www.lostfilm.download/mr/series/12_12_12/season_1/episode_8/"
+    },
     {
       "id": "5878a7763afacca4da1c",
       "title": "САС: Неизвестные герои (SAS: Rogue Heroes). 6 серия. (S01E06)",
