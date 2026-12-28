@@ -1,8 +1,28 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-27T21:01:43Z",
+  "updatedAt": "2026-12-28T01:04:42Z",
   "entries": [
+    {
+      "id": "a3613dede69b660f8b00",
+      "title": "Король Фриско (Frisco King). Потихоньку. (S01E03)",
+      "seriesRu": "Король Фриско",
+      "seriesEn": "Frisco King",
+      "season": 1,
+      "episode": 3,
+      "published": "2026-12-27T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Frisco_King/season_1/episode_3/"
+    },
+    {
+      "id": "be6abb5d0068c73c2f9a",
+      "title": "Декстер: Воскрешение (Dexter: Resurrection). Каждому по заслугам. (S02E09)",
+      "seriesRu": "Декстер: Воскрешение",
+      "seriesEn": "Dexter: Resurrection",
+      "season": 2,
+      "episode": 9,
+      "published": "2026-12-27T20:57:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Dexter_Resurrection/season_2/episode_9/"
+    },
     {
       "id": "1995c7764bca8eae4727",
       "title": "Шершни (Yellowjackets). Другая Тай. (S04E06)",
