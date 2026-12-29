@@ -1,8 +1,28 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-29T02:24:08Z",
+  "updatedAt": "2026-12-29T23:37:23Z",
   "entries": [
+    {
+      "id": "a616c03b35b56f6a335c",
+      "title": "Эмили в Париже (Emily in Paris). Бал. (S06E03)",
+      "seriesRu": "Эмили в Париже",
+      "seriesEn": "Emily in Paris",
+      "season": 6,
+      "episode": 3,
+      "published": "2026-12-29T20:30:49Z",
+      "link": "https://www.lostfilm.download/mr/series/Emily_in_Paris/season_6/episode_3/"
+    },
+    {
+      "id": "6e1957f7859f4c8e123b",
+      "title": "Третий лишний: Мультсериал (Ted: The Animated Series). Очень беннетский День Благодарения. (S01E06)",
+      "seriesRu": "Третий лишний: Мультсериал",
+      "seriesEn": "Ted: The Animated Series",
+      "season": 1,
+      "episode": 6,
+      "published": "2026-12-29T18:05:55Z",
+      "link": "https://www.lostfilm.download/mr/series/Ted_The_Animated_Series/season_1/episode_6/"
+    },
     {
       "id": "be85e75decb141cd090f",
       "title": "Гарри Поттер (Harry Potter). Распределяющая шляпа. (S01E02)",
