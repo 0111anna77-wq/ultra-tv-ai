@@ -1,8 +1,48 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-28T19:00:08Z",
+  "updatedAt": "2026-12-29T02:24:08Z",
   "entries": [
+    {
+      "id": "be85e75decb141cd090f",
+      "title": "Гарри Поттер (Harry Potter). Распределяющая шляпа. (S01E02)",
+      "seriesRu": "Гарри Поттер",
+      "seriesEn": "Harry Potter",
+      "season": 1,
+      "episode": 2,
+      "published": "2026-12-28T20:59:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Harry_Potter/season_1/episode_2/"
+    },
+    {
+      "id": "e7db2513d6dfac981a37",
+      "title": "Гарри Поттер (Harry Potter). Мальчик, который выжил. (S01E01)",
+      "seriesRu": "Гарри Поттер",
+      "seriesEn": "Harry Potter",
+      "season": 1,
+      "episode": 1,
+      "published": "2026-12-28T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Harry_Potter/season_1/episode_1/"
+    },
+    {
+      "id": "5ba6fe13a757fa772fcf",
+      "title": "Ноктюрн (Nocturne). Не делай добра. (S01E10)",
+      "seriesRu": "Ноктюрн",
+      "seriesEn": "Nocturne",
+      "season": 1,
+      "episode": 10,
+      "published": "2026-12-28T20:58:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Nocturne/season_1/episode_10/"
+    },
+    {
+      "id": "8266c7ee630becc11ada",
+      "title": "Эмили в Париже (Emily in Paris). Мамма миа! Снова за старое!. (S06E02)",
+      "seriesRu": "Эмили в Париже",
+      "seriesEn": "Emily in Paris",
+      "season": 6,
+      "episode": 2,
+      "published": "2026-12-28T20:42:00Z",
+      "link": "https://www.lostfilm.download/mr/series/Emily_in_Paris/season_6/episode_2/"
+    },
     {
       "id": "6d3bbf5642c77515f59f",
       "title": "Третий лишний: Мультсериал (Ted: The Animated Series). 451 по Мишкогейту. (S01E05)",
