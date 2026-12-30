@@ -1,8 +1,18 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-29T23:37:23Z",
+  "updatedAt": "2026-12-30T18:43:04Z",
   "entries": [
+    {
+      "id": "7b1a6c501f5e76349fd9",
+      "title": "Эмили в Париже (Emily in Paris). Плюс один. (S06E04)",
+      "seriesRu": "Эмили в Париже",
+      "seriesEn": "Emily in Paris",
+      "season": 6,
+      "episode": 4,
+      "published": "2026-12-30T15:28:34Z",
+      "link": "https://www.lostfilm.download/mr/series/Emily_in_Paris/season_6/episode_4/"
+    },
     {
       "id": "a616c03b35b56f6a335c",
       "title": "Эмили в Париже (Emily in Paris). Бал. (S06E03)",
