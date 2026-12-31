@@ -1,8 +1,38 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-31T14:54:54Z",
+  "updatedAt": "2026-12-31T21:23:55Z",
   "entries": [
+    {
+      "id": "6f61c42d15598e3ea3a7",
+      "title": "Эмили в Париже (Emily in Paris). Двое на дороге. (S06E05)",
+      "seriesRu": "Эмили в Париже",
+      "seriesEn": "Emily in Paris",
+      "season": 6,
+      "episode": 5,
+      "published": "2026-12-31T18:38:50Z",
+      "link": "https://www.lostfilm.download/mr/series/Emily_in_Paris/season_6/episode_5/"
+    },
+    {
+      "id": "6498dc426123c75cb362",
+      "title": "Убийства в одном здании (Only Murders in the Building). Лондонские мосты. (S06E06)",
+      "seriesRu": "Убийства в одном здании",
+      "seriesEn": "Only Murders in the Building",
+      "season": 6,
+      "episode": 6,
+      "published": "2026-12-31T17:35:37Z",
+      "link": "https://www.lostfilm.download/mr/series/Only_Murders_in_the_Building/season_6/episode_6/"
+    },
+    {
+      "id": "2919a4baee0e7bc6ba92",
+      "title": "Третий лишний: Мультсериал (Ted: The Animated Series). Печенько-монстры. (S01E07)",
+      "seriesRu": "Третий лишний: Мультсериал",
+      "seriesEn": "Ted: The Animated Series",
+      "season": 1,
+      "episode": 7,
+      "published": "2026-12-31T16:25:04Z",
+      "link": "https://www.lostfilm.download/mr/series/Ted_The_Animated_Series/season_1/episode_7/"
+    },
     {
       "id": "5ba7930f775803415644",
       "title": "Хорошая дочь (The Good Daughter). Что случилось с Сэм. (S01E02)",
