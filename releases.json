@@ -1,8 +1,28 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-31T00:04:52Z",
+  "updatedAt": "2026-12-31T14:54:54Z",
   "entries": [
+    {
+      "id": "5ba7930f775803415644",
+      "title": "Хорошая дочь (The Good Daughter). Что случилось с Сэм. (S01E02)",
+      "seriesRu": "Хорошая дочь",
+      "seriesEn": "The Good Daughter",
+      "season": 1,
+      "episode": 2,
+      "published": "2026-12-31T09:01:58Z",
+      "link": "https://www.lostfilm.download/mr/series/The_Good_Daughter/season_1/episode_2/"
+    },
+    {
+      "id": "76d6fe3f76acd472643e",
+      "title": "Золотая секира (Golden Axe). Легенда об Изумрудном клинке. (S01E01)",
+      "seriesRu": "Золотая секира",
+      "seriesEn": "Golden Axe",
+      "season": 1,
+      "episode": 1,
+      "published": "2026-12-31T08:50:58Z",
+      "link": "https://www.lostfilm.download/mr/series/Golden_Axe/season_1/episode_1/"
+    },
     {
       "id": "ea8a3ced5cc59a1b9044",
       "title": "САС: Неизвестные герои (SAS: Rogue Heroes). 1 серия. (S02E01)",
