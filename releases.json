@@ -1,8 +1,58 @@
 {
   "version": 1,
   "source": "LostFilm.tv RSS",
-  "updatedAt": "2026-12-31T21:23:55Z",
+  "updatedAt": "2027-01-01T17:46:15Z",
   "entries": [
+    {
+      "id": "b86767cc82d167bc0063",
+      "title": "Третий лишний: Мультсериал (Ted: The Animated Series). С Мишдеством!. (S01E08)",
+      "seriesRu": "Третий лишний: Мультсериал",
+      "seriesEn": "Ted: The Animated Series",
+      "season": 1,
+      "episode": 8,
+      "published": "2027-01-01T13:45:42Z",
+      "link": "https://www.lostfilm.download/mr/series/Ted_The_Animated_Series/season_1/episode_8/"
+    },
+    {
+      "id": "0d5ce71d03ebd0b5051e",
+      "title": "САС: Неизвестные герои (SAS: Rogue Heroes). 2 серия. (S02E02)",
+      "seriesRu": "САС: Неизвестные герои",
+      "seriesEn": "SAS: Rogue Heroes",
+      "season": 2,
+      "episode": 2,
+      "published": "2027-01-01T13:39:30Z",
+      "link": "https://www.lostfilm.download/mr/series/SAS_Rogue_Heroes/season_2/episode_2/"
+    },
+    {
+      "id": "56849f104df4f17f6b5a",
+      "title": "Золотая секира (Golden Axe). Ездовые звери. (S01E02)",
+      "seriesRu": "Золотая секира",
+      "seriesEn": "Golden Axe",
+      "season": 1,
+      "episode": 2,
+      "published": "2027-01-01T13:36:36Z",
+      "link": "https://www.lostfilm.download/mr/series/Golden_Axe/season_1/episode_2/"
+    },
+    {
+      "id": "a4aa7f970a9c7caea010",
+      "title": "Хорошая дочь (The Good Daughter). Что случилось в Нью-Йорке. (S01E03)",
+      "seriesRu": "Хорошая дочь",
+      "seriesEn": "The Good Daughter",
+      "season": 1,
+      "episode": 3,
+      "published": "2027-01-01T13:33:38Z",
+      "link": "https://www.lostfilm.download/mr/series/The_Good_Daughter/season_1/episode_3/"
+    },
+    {
+      "id": "8bf67b25815f8fd03519",
+      "title": "Чудовище внутри меня (The Beast in Me). Бешеный пёс. (S01E01)",
+      "seriesRu": "Чудовище внутри меня",
+      "seriesEn": "The Beast in Me",
+      "season": 1,
+      "episode": 1,
+      "published": "2027-01-01T13:27:28Z",
+      "link": "https://www.lostfilm.download/mr/series/The_Beast_in_Me/season_1/episode_1/"
+    },
     {
       "id": "6f61c42d15598e3ea3a7",
       "title": "Эмили в Париже (Emily in Paris). Двое на дороге. (S06E05)",
